@@ -1,1 +1,1 @@
-# AI---Video-Assistant
+This is a AI video Assitant.
